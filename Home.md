@@ -28,9 +28,8 @@ So *Agile Software Development* came about, with its focus on 2 week "sprints" i
 
 ### Conway's Law
 In 1967, shortly before the internet (which debuted in 1969), Melvin Conway came up with what is now known as Conway's Law, which states:
-```
-Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure.
-```
+> Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure.
+
 Which basically means that how different departments within a company communicate with each other, is exactly how the different parts of their "system", which in our case is software, will communicate with each other.
 
 In terms of talking about software development and cloud technologies, it's **Inverse Conway's Maneuver** that we want to talk about.  Inverse Conway's Maneuver is when a company restructures itself to align it business processes so that it produces the architecture that is desired in its software and decreases the cross-team / department communication, so that the development of the key parts of the system can happen quickly.
